@@ -28,7 +28,7 @@ Become a proficient full-stack MERN developer by building real projects and cons
 | Phase | Topic | Status |
 |-------|-------|--------|
 | Phase 1 | HTML Fundamentals | ✅done |
-| Phase 2 | CSS Fundamentals | ⬜ Upcoming |
+| Phase 2 | CSS Fundamentals | ✅done |
 | Phase 3 | Tailwind CSS | ⬜ Upcoming |
 | Phase 4 | JavaScript | ⬜ Upcoming |
 | Phase 5 | React.js | ⬜ Upcoming |
